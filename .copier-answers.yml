@@ -67,6 +67,6 @@ mcp_transport: http
 mcp_url: https://nl-gov-data.whitebush-d817afec.westeurope.azurecontainerapps.io/mcp
 plugin_name: Ministerie van Economische Zaken en Klimaat
 plugin_slug: nl-ez-plugin
-provider_targets: openai,codex,claude,cursor,copilot,vscode,kiro,gemini
+provider_targets: openai,codex,claude,cursor,copilot,vscode,kiro
 repo_slug: nl-ez-plugin-plugin
 version: 0.1.0
