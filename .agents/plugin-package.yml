@@ -8,7 +8,7 @@ schema_version: 1
 identity:
   name: nl-ez-plugin
   display_name: Ministerie van Economische Zaken
-  version: 0.5.63
+  version: 0.5.67
   description: Branded plugin for Ministerie van Economische Zaken en Klimaat (nl-ez). Composes Dutch
     government data intelligence (nl-gov-data MCP — Tweede Kamer, Rijksoverheid, KOOP, BWB, Wetgevingskalender,
     Rechtspraak, CBS, plus nl-issue-framing, nl-parliamentary-positioning, nl-policy-legislative-landscape,
@@ -46,19 +46,19 @@ portable_capabilities:
   dutch-government-research:
     summary: Dutch government, parliament and legislation research
     skills:
-    - nl-accountability
-    - nl-dossier-tracker
     - nl-eu-transposition
-    - nl-evidence-grounding
     - nl-gov-data
     - nl-guide
     - nl-horizon-scan
     - nl-issue-framing
-    - nl-monitor
     - nl-parliamentary-positioning
     - nl-policy-legislative-landscape
     - nl-tensions
     - nl-dossier-brief
+    - nl-commitment-scorecard
+    - nl-bill-passage-forecast
+    - nl-claim-check
+    - nl-policy-alerts
     mcp_servers:
     - nl-gov-data
   eu-gov-data-workflows:
@@ -88,32 +88,29 @@ portable_capabilities:
       brand
     skills:
     - format-prepare-document
-    - format-html-hd
     - format-pptx
     - format-docx
     - format-pdf
-    - format-pdf-hd
     - format-xlsx
     - format-diagram
     - format-chart
     - format-motion
-    - format-video-hd
     - format-guide
     - format-i18n
+    - format-html-slide-deck
+    - format-branded-pdf
+    - format-explainer-video
+    - format-project-record
     mcp_servers:
     - stromy-format
 skills:
   include:
   - getting-started
-  - nl-accountability
-  - nl-dossier-tracker
   - nl-eu-transposition
-  - nl-evidence-grounding
   - nl-gov-data
   - nl-guide
   - nl-horizon-scan
   - nl-issue-framing
-  - nl-monitor
   - nl-parliamentary-positioning
   - nl-policy-legislative-landscape
   - nl-tensions
@@ -129,20 +126,25 @@ skills:
   - asset-editor
   - asset-feedback
   - format-prepare-document
-  - format-html-hd
   - format-pptx
   - format-docx
   - format-pdf
-  - format-pdf-hd
   - format-xlsx
   - format-diagram
   - format-chart
   - format-motion
-  - format-video-hd
   - format-guide
   - format-i18n
   - asset-guide
   - asset-workspace-setup
+  - nl-commitment-scorecard
+  - nl-bill-passage-forecast
+  - nl-claim-check
+  - nl-policy-alerts
+  - format-html-slide-deck
+  - format-branded-pdf
+  - format-explainer-video
+  - format-project-record
   provider_extras:
   - skill: format-workspace-cowork
     providers:
@@ -150,12 +152,6 @@ skills:
     capability: cowork-workspace
     reason: Co-edits SharePoint workspace artifacts through workspace-scoped tools that exist only in
       a Cowork workspace session.
-  - skill: format-workspace-memory
-    providers:
-    - claude
-    capability: cowork-workspace
-    reason: Reads and writes the client's SharePoint workspace record through workspace-scoped tools that
-      exist only in a Cowork workspace session.
 providers:
   claude:
     hooks: ./hooks/hooks.json
