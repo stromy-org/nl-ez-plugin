@@ -42,3 +42,8 @@
   --title-margin:  60pt;
   --content-margin: 40pt;
 }
+
+/* style tokens: generated from style_profile by brand_compile.py, never edited here */
+:root {
+  --style-heading-weight: 700;
+}

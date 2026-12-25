@@ -77,7 +77,7 @@
       "rightsStatus": "unknown"
     }
   },
-  "tokens_css": ":root {\n  /* ── Rijksoverheid / EZK brand tokens ── */\n\n  /* Colors */\n  --color-primary:        #154273;  /* Rijksblauw */\n  --color-secondary:      #01689b;  /* Interactive blue — links, CTAs */\n  --color-accent:         #ffb612;  /* Amber — Dutch gold, alert accent */\n\n  /* Semantic — Rijkshuisstijl values from charter.colors, not framework\n   * defaults. success/warning were declared in the charter but never emitted\n   * here, so any consumer var() fell through to its fallback instead. */\n  --color-success:        #39870c;\n  --color-warning:        #e17000;\n  --color-error:          #c63c2c;  /* Error / warning red */\n\n  --color-text:           #1D1D1B;  /* Near-black — wordmark, headings */\n  --color-text-body:      #333333;  /* Body text */\n  --color-text-meta:      #535353;  /* Captions, timestamps */\n  --color-text-light:     #535353;  /* charter.colors.textLight */\n  --color-text-on-dark:   #FFFFFF;  /* Text on primary/dark backgrounds */\n\n  --color-background:     #FFFFFF;\n  /* templates/pptx/*.html declare --color-background-alt in their token\n   * contract; without it footer-bar/section-divider fell back to #e5e5e5 and\n   * plain white respectively, instead of the real #f3f3f3 panel grey. */\n  --color-background-alt: #f3f3f3;\n  --color-surface:        #f3f3f3;  /* Panel / table backgrounds */\n  --color-border:         #e6e6e6;\n\n  --color-white:          #FFFFFF;\n\n  /* Typography */\n  --font-heading: 'RO Sans', Calibri, Arial, Verdana, sans-serif;\n  --font-body:    'RO Sans', Calibri, Arial, Verdana, sans-serif;\n  --font-serif:   'RO Serif', Georgia, 'Times New Roman', serif;\n\n  --font-weight-regular: 400;\n  --font-weight-bold:    700;\n\n  /* Presentation */\n  --slide-margin:  40pt;\n  --title-margin:  60pt;\n  --content-margin: 40pt;\n}\n",
+  "tokens_css": ":root {\n  /* ── Rijksoverheid / EZK brand tokens ── */\n\n  /* Colors */\n  --color-primary:        #154273;  /* Rijksblauw */\n  --color-secondary:      #01689b;  /* Interactive blue — links, CTAs */\n  --color-accent:         #ffb612;  /* Amber — Dutch gold, alert accent */\n\n  /* Semantic — Rijkshuisstijl values from charter.colors, not framework\n   * defaults. success/warning were declared in the charter but never emitted\n   * here, so any consumer var() fell through to its fallback instead. */\n  --color-success:        #39870c;\n  --color-warning:        #e17000;\n  --color-error:          #c63c2c;  /* Error / warning red */\n\n  --color-text:           #1D1D1B;  /* Near-black — wordmark, headings */\n  --color-text-body:      #333333;  /* Body text */\n  --color-text-meta:      #535353;  /* Captions, timestamps */\n  --color-text-light:     #535353;  /* charter.colors.textLight */\n  --color-text-on-dark:   #FFFFFF;  /* Text on primary/dark backgrounds */\n\n  --color-background:     #FFFFFF;\n  /* templates/pptx/*.html declare --color-background-alt in their token\n   * contract; without it footer-bar/section-divider fell back to #e5e5e5 and\n   * plain white respectively, instead of the real #f3f3f3 panel grey. */\n  --color-background-alt: #f3f3f3;\n  --color-surface:        #f3f3f3;  /* Panel / table backgrounds */\n  --color-border:         #e6e6e6;\n\n  --color-white:          #FFFFFF;\n\n  /* Typography */\n  --font-heading: 'RO Sans', Calibri, Arial, Verdana, sans-serif;\n  --font-body:    'RO Sans', Calibri, Arial, Verdana, sans-serif;\n  --font-serif:   'RO Serif', Georgia, 'Times New Roman', serif;\n\n  --font-weight-regular: 400;\n  --font-weight-bold:    700;\n\n  /* Presentation */\n  --slide-margin:  40pt;\n  --title-margin:  60pt;\n  --content-margin: 40pt;\n}\n\n/* style tokens: generated from style_profile by brand_compile.py, never edited here */\n:root {\n  --style-heading-weight: 700;\n}\n",
   "identity": {
     "name": "Ministerie van Economische Zaken en Klimaat",
     "company": {
@@ -358,6 +358,16 @@
       "styles": "templates/docx/styles.docx"
     }
   },
+  "style_profile": {
+    "version": 1,
+    "type": {
+      "headingWeight": 700
+    },
+    "accentDevice": "none"
+  },
+  "style_tokens": {
+    "--style-heading-weight": "700"
+  },
   "fallbacksUsed": [],
   "token_roles": {
     "surface": "--color-surface",
@@ -596,6 +606,8 @@
       "presentation",
       "schemaVersion",
       "spreadsheet",
+      "style_profile",
+      "style_tokens",
       "templates",
       "tier",
       "token_roles",
@@ -606,6 +618,6 @@
     ],
     "visual_grammar_dimensions": [],
     "images_count": 6,
-    "sha256": "a099abf96fc04bb465a7e8199d3b1bd54d07144b8655f1fcd008d73a5f00f9ee"
+    "sha256": "d4c9f19d999b4032826e9bad15ac318f28d7489cd87cb406db0861eb13a7bca2"
   }
 }
