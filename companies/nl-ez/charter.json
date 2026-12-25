@@ -2,7 +2,6 @@
   "meta": {
     "slug": "nl-ez",
     "name": "Ministerie van Economische Zaken en Klimaat",
-    "short_name": "EZK",
     "tagline": "De Rijksoverheid. Voor Nederland.",
     "domain": "rijksoverheid.nl",
     "industry": "Government / Economic Policy",
@@ -119,10 +118,7 @@
     "aspectRatio": "16:9",
     "slideMargin": "40pt",
     "titleMargin": "60pt",
-    "contentMargin": "40pt",
-    "primaryBackground": "#FFFFFF",
-    "accentBackground": "#154273",
-    "linkColor": "#01689b"
+    "contentMargin": "40pt"
   },
   "images": {
     "overlay": {
