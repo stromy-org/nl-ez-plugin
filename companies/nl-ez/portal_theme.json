@@ -1,0 +1,26 @@
+{
+  "display_name": "Ministerie van Economische Zaken en Klimaat",
+  "colors": {
+    "primary": "#154273",
+    "ink": "#1d1d1b",
+    "surface": "#ffffff",
+    "muted": "#535353"
+  },
+  "fonts": {
+    "heading": {
+      "family": "RO Sans",
+      "fallback": "Segoe UI, Verdana, Arial, sans-serif"
+    },
+    "body": {
+      "family": "RO Sans",
+      "fallback": "Segoe UI, Verdana, Arial, sans-serif"
+    }
+  },
+  "logo": {
+    "light": {
+      "sha256": "9be4fed52b1b87947c8d7c607e689f99b8d758e0e858fbb9880dae79f0b705ab",
+      "format": "svg"
+    }
+  },
+  "accentDevice": "none"
+}
