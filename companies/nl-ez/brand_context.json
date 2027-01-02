@@ -86,7 +86,6 @@
   },
   "boilerplate": {
     "footer": "Ministerie van Economische Zaken en Klimaat",
-    "confidentiality": "Confidential — Ministerie van Economische Zaken en Klimaat internal use only. Do not distribute without written permission.",
     "copyright": "© {{year}} Ministerie van Economische Zaken en Klimaat. All rights reserved."
   },
   "expression": {
@@ -627,6 +626,6 @@
     ],
     "visual_grammar_dimensions": [],
     "images_count": 6,
-    "sha256": "1f5bb29c413d241d63d3eb1dd4f196290b116aa56c4f5ba222d2a08657093c80"
+    "sha256": "7bbf1369cfbffbec97994ac9cfafdc2f5e017be3aa5336a34895c8a09cbad323"
   }
 }
